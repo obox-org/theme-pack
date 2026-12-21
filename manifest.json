@@ -8,7 +8,7 @@
   "author": "community",
   "publisher": "community",
   "source": "user",
-  "version": "2.0.0",
+  "version": "1.0.0",
   "description": {
     "zh-CN": "注册北欧暮蓝 (Nordic Dusk)、暖麻羊皮 (Warm Linen) 与纯黑碳素 (Midnight Carbon) 三套主题。",
     "en-US": "Registers Nordic Dusk, Warm Linen Light, and Midnight Carbon themes into obox Settings.",
@@ -20,7 +20,11 @@
     "themes": [
       {
         "id": "nordic-dusk",
-        "label": { "zh-CN": "北欧暮蓝 (Nordic Dusk)", "en-US": "Nordic Dusk", "ja-JP": "ノルディック・ダスク" },
+        "label": {
+          "zh-CN": "北欧暮蓝 (Nordic Dusk)",
+          "en-US": "Nordic Dusk",
+          "ja-JP": "ノルディック・ダスク"
+        },
         "type": "dark",
         "tokens": {
           "bg": "#1c212b",
@@ -46,7 +50,11 @@
       },
       {
         "id": "solarized-linen",
-        "label": { "zh-CN": "暖麻羊皮 (Warm Linen)", "en-US": "Warm Linen Light", "ja-JP": "ウォームリネン" },
+        "label": {
+          "zh-CN": "暖麻羊皮 (Warm Linen)",
+          "en-US": "Warm Linen Light",
+          "ja-JP": "ウォームリネン"
+        },
         "type": "light",
         "tokens": {
           "bg": "#f6f3ec",
@@ -72,7 +80,11 @@
       },
       {
         "id": "midnight-carbon",
-        "label": { "zh-CN": "纯黑碳素 (Midnight Carbon)", "en-US": "Midnight Carbon", "ja-JP": "ミッドナイト・カーボン" },
+        "label": {
+          "zh-CN": "纯黑碳素 (Midnight Carbon)",
+          "en-US": "Midnight Carbon",
+          "ja-JP": "ミッドナイト・カーボン"
+        },
         "type": "dark",
         "tokens": {
           "bg": "#090a0c",
