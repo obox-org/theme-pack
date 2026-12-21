@@ -16,6 +16,7 @@
   },
   "icon": "Palette",
   "category": "themes",
+  "main": "extensions.js",
   "contributes": {
     "themes": [
       {
